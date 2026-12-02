@@ -705,6 +705,33 @@ releases:
       x86_64-windows:
         url: https://github.com/go-task/task/releases/download/v3.54.0/task_windows_amd64.zip
         sha256: 837f42f71899ea41d07a47acc81d4d6ea80cb41c68292345f915c656473efcb7
+  3.55.0:
+    added_at: 2026-12-02T03:59:12.819570467Z
+    assets:
+      aarch64-linux:
+        url: https://github.com/go-task/task/releases/download/v3.55.0/task_linux_arm64.tar.gz
+        sha256: 6dadcfe592c04b1ac4cbb3175cf4388a61e01359ce699164a2ddf441a50d36db
+      aarch64-macos:
+        url: https://github.com/go-task/task/releases/download/v3.55.0/task_darwin_arm64.tar.gz
+        sha256: d6629cdfda5a490e4290e8cba9641c12fe50c7a821689462fc76a1b83ade4c82
+      aarch64-windows:
+        url: https://github.com/go-task/task/releases/download/v3.55.0/task_windows_arm64.zip
+        sha256: ff3c3a8b317c83b44f170a2fedf0eca9968320298b65d256d86c42c061149fa7
+      x86-linux:
+        url: https://github.com/go-task/task/releases/download/v3.55.0/task_linux_386.tar.gz
+        sha256: c1f6ce6ded280e00a99930450b3bcbf891db91bd3b1f6d079ab65b312fbe0bad
+      x86-windows:
+        url: https://github.com/go-task/task/releases/download/v3.55.0/task_windows_386.zip
+        sha256: 1eed31587649ad8d0bf11847b263d8dd9193864d1cc7d7507a5a13d6a4e7f837
+      x86_64-linux:
+        url: https://github.com/go-task/task/releases/download/v3.55.0/task_linux_amd64.tar.gz
+        sha256: 82ed42072d958476ee5da1619366bcc6bff06cc567eb1403e83be3b03a21dd03
+      x86_64-macos:
+        url: https://github.com/go-task/task/releases/download/v3.55.0/task_darwin_amd64.tar.gz
+        sha256: c52b69cddb55a495197a70926ec39c115fbeda60c018fafa50f14f931bab7088
+      x86_64-windows:
+        url: https://github.com/go-task/task/releases/download/v3.55.0/task_windows_amd64.zip
+        sha256: f2f584bb9707daddd351c60e95f18ccee0d9215e95153364a09d78a08a9e5a4c
 installs:
   3.38.0:
     any-any:
