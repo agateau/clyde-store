@@ -444,6 +444,27 @@ releases:
       x86_64-windows:
         url: https://github.com/j178/prek/releases/download/v0.5.12/prek-x86_64-pc-windows-msvc.zip
         sha256: c077339127e07fea07d645ee25b007e454527b45aa9af1671d7644ce20481c21
+  0.6.0:
+    added_at: 2026-12-02T03:59:15.546926390Z
+    assets:
+      aarch64-linux:
+        url: https://github.com/j178/prek/releases/download/v0.6.0/prek-aarch64-unknown-linux-musl.tar.gz
+        sha256: a9cb4fc96bc37ac07a3b6386bf17355218ba9496626b4e40d5d9b71e3ef20258
+      aarch64-macos:
+        url: https://github.com/j178/prek/releases/download/v0.6.0/prek-aarch64-apple-darwin.tar.gz
+        sha256: 98c73ff610694fa979cce21e6d388f784109524644a6ba3f939dd7e20972d81f
+      aarch64-windows:
+        url: https://github.com/j178/prek/releases/download/v0.6.0/prek-aarch64-pc-windows-msvc.zip
+        sha256: 5202f5fdffc28e05d7b94dd133d30dec7122157ac316638af4a16ee31bf02093
+      x86_64-linux:
+        url: https://github.com/j178/prek/releases/download/v0.6.0/prek-x86_64-unknown-linux-musl.tar.gz
+        sha256: a36fc9f902deb1498a72075e37e074ee27139a9a40fc57dc4b308546fb5267e8
+      x86_64-macos:
+        url: https://github.com/j178/prek/releases/download/v0.6.0/prek-x86_64-apple-darwin.tar.gz
+        sha256: 7c663dd147be194de1655a4c8090d0c27a2862ff4eaea69d3b9c323e5f07eb76
+      x86_64-windows:
+        url: https://github.com/j178/prek/releases/download/v0.6.0/prek-x86_64-pc-windows-msvc.zip
+        sha256: 185e983e212a567a0dba11a1dbca10a8b8d7ac007c7bd344a2d2448fb3240ba4
 installs:
   0.3.1:
     any-any:
