@@ -819,6 +819,18 @@ releases:
       x86_64-macos:
         url: https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.12.16%2B20261124-x86_64-apple-darwin-install_only.tar.gz
         sha256: ccce24cfd3f56f62561d2c9480fcc567ca3a9bac68450cd73e11aeb631befa1f
+  20261201.0.0:
+    added_at: 2026-12-02T03:59:59.160857553Z
+    assets:
+      aarch64-macos:
+        url: https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.12.16%2B20261201-aarch64-apple-darwin-install_only.tar.gz
+        sha256: 0e261d16dc690890b864c7e4895dd353b2b90d53177822ad3c16c5949e1417c2
+      x86_64-linux:
+        url: https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.12.16%2B20261201-x86_64_v3-unknown-linux-gnu-install_only.tar.gz
+        sha256: 5902cbfd08931a550ea284394a173d96ecbc004f77344f1d08a3556cefb4b29e
+      x86_64-macos:
+        url: https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.12.16%2B20261201-x86_64-apple-darwin-install_only.tar.gz
+        sha256: 5f511089f588c511ed3c26bbbc1de5047dcbead229d2a715160f4dd159c0180e
 installs:
   20240224.0.0:
     any-any:
