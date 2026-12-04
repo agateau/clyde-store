@@ -1,0 +1,30 @@
+name: markless
+description: A terminal markdown viewer with image support
+homepage: https://github.com/jvanderberg/markless
+repository: https://github.com/jvanderberg/markless
+releases:
+  0.9.29:
+    added_at: 2026-12-04T13:02:51.395617811Z
+    assets:
+      aarch64-linux:
+        url: https://github.com/jvanderberg/markless/releases/download/v0.9.29/markless-aarch64-unknown-linux-gnu.tar.gz
+        sha256: 3e0aad1172792475c11a3241eb6bc99a316e9efd900e3ea4401f6d8714dc81eb
+      aarch64-macos:
+        url: https://github.com/jvanderberg/markless/releases/download/v0.9.29/markless-aarch64-apple-darwin.tar.gz
+        sha256: 6f3bdaeb77e738e0c162e602f18a5bddc35361a391a68253429b21a8427c6b47
+      x86_64-linux:
+        url: https://github.com/jvanderberg/markless/releases/download/v0.9.29/markless-x86_64-unknown-linux-gnu.tar.gz
+        sha256: 7c7911ee34707ff85dbbee2b7f588f4366067adbad2a3a4d5730d0165249599d
+      x86_64-macos:
+        url: https://github.com/jvanderberg/markless/releases/download/v0.9.29/markless-x86_64-apple-darwin.tar.gz
+        sha256: f57d9b6f3db5527a59290ce16bb371286f5dc94664fa2955d2e03ab03fceafcc
+      x86_64-windows:
+        url: https://github.com/jvanderberg/markless/releases/download/v0.9.29/markless-x86_64-pc-windows-msvc.zip
+        sha256: bbcaa055ace745627c33eea85d656de396a638100c46e30e906904770b29248d
+installs:
+  0.9.29:
+    any-any:
+      files:
+        markless${exe_ext}: bin/
+      tests:
+      - markless${exe_ext} --version
