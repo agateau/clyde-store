@@ -213,6 +213,21 @@ releases:
       x86_64-macos:
         url: https://github.com/wtfutil/wtf/releases/download/v0.50.0/wtf_0.50.0_darwin_amd64.tar.gz
         sha256: 880fd191aee3c8dfeb9dbb297d4b384da754dd56dd59e6f49de52ab614551a08
+  0.51.1:
+    added_at: 2026-12-05T16:06:55.559557156Z
+    assets:
+      aarch64-linux:
+        url: https://github.com/wtfutil/wtf/releases/download/v0.51.1/tessera--v0.51.1--linux-arm64.tar.gz
+        sha256: f81276856728a83742e98c282ad979ebfbe59fc37f06ee676a0332735f0fc9fe
+      aarch64-macos:
+        url: https://github.com/wtfutil/wtf/releases/download/v0.51.1/tessera--v0.51.1--macos-arm64.tar.gz
+        sha256: faef784e9dfab69509c4347d56ca987e3798d7b439f5275b7225fd9db3e7e956
+      x86_64-linux:
+        url: https://github.com/wtfutil/wtf/releases/download/v0.51.1/tessera--v0.51.1--linux-amd64.tar.gz
+        sha256: 9d09dbf1e33d10d569b2e2c3bb560ceb28031f1fda930efea35dd95130497570
+      x86_64-macos:
+        url: https://github.com/wtfutil/wtf/releases/download/v0.51.1/tessera--v0.51.1--macos-amd64.tar.gz
+        sha256: a6b6fb957a4210220c5c7677359e49512100b9dc60ded6eac66640e7beed751d
 installs:
   0.41.0:
     any-any:
