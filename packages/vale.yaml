@@ -804,6 +804,27 @@ releases:
       x86_64-windows:
         url: https://github.com/errata-ai/vale/releases/download/v3.3.1/vale_3.3.1_Windows_64-bit.zip
         sha256: 7bc75b694ebf510c9d81d45b5818fd40c490a74183272df19d0432a5b7632759
+  3.30.0:
+    added_at: 2026-12-05T16:07:25.606349204Z
+    assets:
+      aarch64-linux:
+        url: https://github.com/vale-cli/vale/releases/download/v3.30.0/vale_3.30.0_Linux_arm64.tar.gz
+        sha256: 0ca729cfa7bf51f92033c7524a1c8ec9dfe8f6636935de0dc87d8a77ff5b0584
+      aarch64-macos:
+        url: https://github.com/vale-cli/vale/releases/download/v3.30.0/vale_3.30.0_macOS_arm64.tar.gz
+        sha256: c8680746aef073cbb35d84b4e56de5c0d62d03e6d8b7eb6335410c145731cfdc
+      aarch64-windows:
+        url: https://github.com/vale-cli/vale/releases/download/v3.30.0/vale_3.30.0_Windows_arm64.zip
+        sha256: 17fe9b6aadbabb75146a380591e593886b18a8eb80a68aaf548af27bfa833516
+      x86_64-linux:
+        url: https://github.com/vale-cli/vale/releases/download/v3.30.0/vale_3.30.0_Linux_64-bit.tar.gz
+        sha256: 7405d6da97dc2484650a96fefad003f844ff968def2d7a816e6953f001ab4819
+      x86_64-macos:
+        url: https://github.com/vale-cli/vale/releases/download/v3.30.0/vale_3.30.0_macOS_64-bit.tar.gz
+        sha256: 8e2f00a4b64a211b47ec97303c15cea6ded191d83baf3d548782194fbc4523fa
+      x86_64-windows:
+        url: https://github.com/vale-cli/vale/releases/download/v3.30.0/vale_3.30.0_Windows_64-bit.zip
+        sha256: 83d386e01822990132e40cdaa7290f72dd06622b3198b49ebfcfc6ef915dcf6d
   3.4.1:
     added_at: null
     assets:
