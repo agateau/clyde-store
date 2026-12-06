@@ -1,0 +1,33 @@
+name: zk
+description: A plain text note-taking assistant
+homepage: https://zk-org.github.io/zk/
+repository: https://github.com/zk-org/zk
+releases:
+  0.15.7:
+    added_at: 2026-12-06T10:45:44.425533733Z
+    assets:
+      aarch64-linux:
+        url: https://github.com/zk-org/zk/releases/download/v0.15.7/zk-v0.15.7-linux-arm64.tar.gz
+        sha256: 8404716171c04e131759feebb551e5946162732f20c178cc38099af10d0ce800
+      aarch64-macos:
+        url: https://github.com/zk-org/zk/releases/download/v0.15.7/zk-v0.15.7-macos-arm64.tar.gz
+        sha256: 9114957dbeedb88415d22df6a085e9294d076658f40af979571a433800cf8c39
+      x86-linux:
+        url: https://github.com/zk-org/zk/releases/download/v0.15.7/zk-v0.15.7-linux-i386.tar.gz
+        sha256: 23d258328f1e04fb3669320e76836b69aea7e63ead313d37c20c3d6401dc25e6
+      x86_64-linux:
+        url: https://github.com/zk-org/zk/releases/download/v0.15.7/zk-v0.15.7-linux-amd64.tar.gz
+        sha256: 9339cf4643159cfc80ee6b9c232abf84076ea154a057bf8926eb71cab37d3abe
+      x86_64-macos:
+        url: https://github.com/zk-org/zk/releases/download/v0.15.7/zk-v0.15.7-macos-x86_64.tar.gz
+        sha256: 688d061f4cf37984ddf8717e6deef0815e2f62819c1ef6f6e825fcdf5fb2fef0
+      x86_64-windows:
+        url: https://github.com/zk-org/zk/releases/download/v0.15.7/zk-v0.15.7-windows-x86_64.tar.gz
+        sha256: ccb8364a89c4998be8278afc296c812a6d6ffea6b27db238f4ea408e83d8a3e3
+installs:
+  0.15.7:
+    any-any:
+      files:
+        zk${exe_ext}: bin/
+      tests:
+      - zk${exe_ext} --version
