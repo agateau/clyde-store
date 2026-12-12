@@ -72,6 +72,24 @@ releases:
       x86_64-windows:
         url: https://github.com/hadolint/hadolint/releases/download/v2.15.1/hadolint-windows-x86_64.exe
         sha256: 01d927294962b5387f9ead4f18679158452be4f17c765ad0bdffe5264b9c7b0a
+  2.16.1:
+    added_at: 2026-12-12T00:12:26.223194884Z
+    assets:
+      aarch64-linux:
+        url: https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-linux-arm64
+        sha256: 1456de767eff1cdd566a4a2f73d600f98d9f7af7e010212de98b40a02e02802e
+      aarch64-macos:
+        url: https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-macos-arm64
+        sha256: 9c04539bd0eb6306b07bb42431013ddc2099f3d3e2363449df11709008d61712
+      x86_64-linux:
+        url: https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-linux-x86_64
+        sha256: a61d39d96e6567f80066a978f37374116392ebae7024f1e09130eb1c96402244
+      x86_64-macos:
+        url: https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-macos-x86_64
+        sha256: a92fe0bfefe1d4aa5082c54ad051f1e9c8b5b21f0a9cfa475867ee1cd5882672
+      x86_64-windows:
+        url: https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-windows-x86_64.exe
+        sha256: 5a6143afe4def7cab2d0f7deb1038171ee16095c2a020df648fdb75d541301da
 installs:
   2.12.0:
     any-any:
