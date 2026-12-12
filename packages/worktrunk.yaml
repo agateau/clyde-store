@@ -507,6 +507,24 @@ releases:
       x86_64-windows:
         url: https://github.com/max-sixty/worktrunk/releases/download/v0.82.0/worktrunk-x86_64-pc-windows-msvc.zip
         sha256: 224325f876b7e4f381255222e18130d8a7575e2c4284baaba4b233f9c56e35a8
+  0.84.0:
+    added_at: 2026-12-12T00:10:57.014837802Z
+    assets:
+      aarch64-linux:
+        url: https://github.com/max-sixty/worktrunk/releases/download/v0.84.0/worktrunk-aarch64-unknown-linux-musl.tar.xz
+        sha256: a6435cc395fe5ac246dbf99285c7dae954f0c267cb2d8b9b3407ca882388498a
+      aarch64-macos:
+        url: https://github.com/max-sixty/worktrunk/releases/download/v0.84.0/worktrunk-aarch64-apple-darwin.tar.xz
+        sha256: ab996216f12c57803a791cdd94b19b46bc3110c9ae09149512be82bac9f8bed6
+      x86_64-linux:
+        url: https://github.com/max-sixty/worktrunk/releases/download/v0.84.0/worktrunk-x86_64-unknown-linux-musl.tar.xz
+        sha256: 6a6b2fe1fc630f94402b931b7120c8feecd6d10761c6f36b3aa913c041c61fd5
+      x86_64-macos:
+        url: https://github.com/max-sixty/worktrunk/releases/download/v0.84.0/worktrunk-x86_64-apple-darwin.tar.xz
+        sha256: bf025e6f29efed1186825829f78c02fb7745d88dca6368886fb503ded7b9110d
+      x86_64-windows:
+        url: https://github.com/max-sixty/worktrunk/releases/download/v0.84.0/worktrunk-x86_64-pc-windows-msvc.zip
+        sha256: cd4023c54c87bc06e694f2f487f29266239c5b2209a7e821196413e8ac58b2f9
 installs:
   0.36.0:
     any-any:
