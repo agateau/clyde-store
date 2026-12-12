@@ -867,6 +867,33 @@ releases:
       x86_64-windows:
         url: https://github.com/railwayapp/cli/releases/download/v5.80.0/railway-v5.80.0-x86_64-pc-windows-msvc.tar.gz
         sha256: 4376f653caf39d3d9f5320389f0de86cdd249a95d428167d29d9a426389f1a9a
+  5.81.0:
+    added_at: 2026-12-12T00:11:39.739469592Z
+    assets:
+      aarch64-linux:
+        url: https://github.com/railwayapp/cli/releases/download/v5.81.0/railway-v5.81.0-aarch64-unknown-linux-musl.tar.gz
+        sha256: a0624f031bda00643442f691ca75d29e4db76cda440c5acad65b01f5188a6ecb
+      aarch64-macos:
+        url: https://github.com/railwayapp/cli/releases/download/v5.81.0/railway-v5.81.0-aarch64-apple-darwin.tar.gz
+        sha256: b8fc5051d95ef94ed8a2509e14499ccf1932dd88a2c3b23792765fc4ab6b6770
+      aarch64-windows:
+        url: https://github.com/railwayapp/cli/releases/download/v5.81.0/railway-v5.81.0-aarch64-pc-windows-msvc.tar.gz
+        sha256: 5b4f69a189a1d3cea4b0cb756b3c7cd36e2b6e3cc777da112eea679c79d75833
+      x86-linux:
+        url: https://github.com/railwayapp/cli/releases/download/v5.81.0/railway-v5.81.0-i686-unknown-linux-musl.tar.gz
+        sha256: fca510ae84d877c7a6cc593785038c599c923d72d7cfe12d180cb580f1e86a08
+      x86-windows:
+        url: https://github.com/railwayapp/cli/releases/download/v5.81.0/railway-v5.81.0-i686-pc-windows-msvc.tar.gz
+        sha256: 52bab5abc303f0501eed3206bc481cd88c3adac98da515d0104cc50d1a71b84b
+      x86_64-linux:
+        url: https://github.com/railwayapp/cli/releases/download/v5.81.0/railway-v5.81.0-x86_64-unknown-linux-musl.tar.gz
+        sha256: a9f802d07e75c4e311e120cdb4bc37146329c5a37c913c51aa3605d7af47a0c2
+      x86_64-macos:
+        url: https://github.com/railwayapp/cli/releases/download/v5.81.0/railway-v5.81.0-x86_64-apple-darwin.tar.gz
+        sha256: 4fcaf9d00c9d003fb6e861f8d79dc828e16cbb93428afa69d0604aa7442e0058
+      x86_64-windows:
+        url: https://github.com/railwayapp/cli/releases/download/v5.81.0/railway-v5.81.0-x86_64-pc-windows-msvc.tar.gz
+        sha256: e054cc15d73b6a23adfc417cc7345d304561d996ed6bc4d6e8e6099bd6fde911
 installs:
   5.23.3:
     any-any:
