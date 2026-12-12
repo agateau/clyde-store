@@ -80,6 +80,24 @@ releases:
       x86_64-windows:
         url: https://sqlite.org/2026/sqlite-tools-win-x64-3540100.zip
         sha256: fb20997ade5583a5fbf1e36db7bc3c82c9416b3f314f16961e1572aa4e49487d
+  3.55.0:
+    added_at: 2026-12-12T00:13:28.095933025Z
+    assets:
+      aarch64-macos:
+        url: https://sqlite.org/2026/sqlite-tools-osx-arm64-3550000.zip
+        sha256: 46953198ba5d158507d41b518c8e7aa5621e5ceb9da19f128f18b9f90195e9eb
+      aarch64-windows:
+        url: https://sqlite.org/2026/sqlite-tools-win-arm64-3550000.zip
+        sha256: dc60af97fc2ce758519a5a41fae033078e32270dba915da2f01454d3b5cada83
+      x86_64-linux:
+        url: https://sqlite.org/2026/sqlite-tools-linux-x64-3550000.zip
+        sha256: 77e83378033c617c880d5ee6973a4900118193d2ab5003992b7094e82f48aa59
+      x86_64-macos:
+        url: https://sqlite.org/2026/sqlite-tools-osx-x64-3550000.zip
+        sha256: ea43c3d8c308e1e37d12fa17266f5b40fa3d05e8159a7466e8e4d50eb0307756
+      x86_64-windows:
+        url: https://sqlite.org/2026/sqlite-tools-win-x64-3550000.zip
+        sha256: dc37d68b0009281e489531dbd76b078161e5d002a08056ec4f79e6e31542ebfe
 installs:
   3.37.0:
     any-any:
