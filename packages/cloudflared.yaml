@@ -219,6 +219,24 @@ releases:
       x86_64-windows:
         url: https://github.com/cloudflare/cloudflared/releases/download/2026.12.1/cloudflared-windows-amd64.exe
         sha256: a2d069c637a199e208a83fc38247ae7cccd128d90d2335ed74f31224cb83db3b
+  2026.12.2:
+    added_at: 2026-12-18T13:41:23.271871759Z
+    assets:
+      aarch64-linux:
+        url: https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-linux-arm64
+        sha256: 4dcab96c353485a9b7f3919c2762f2875560553469460c821a696b6f16e2d947
+      aarch64-macos:
+        url: https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-darwin-arm64.tgz
+        sha256: 9a01239dc2fbdb1af4b7ea7230db612069ae2e6a2ca4466ee70e18b04b7156e3
+      x86_64-linux:
+        url: https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-linux-amd64
+        sha256: 758796d8fdea3c095a6899865e50a7a80b99d12d63a6e0e881ac14dcb1da51c2
+      x86_64-macos:
+        url: https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-darwin-amd64.tgz
+        sha256: f64432dc7b116f78f70853900cc2bb2fd8bc2d9b38acd704b23dcdce2cacfa97
+      x86_64-windows:
+        url: https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-windows-amd64.exe
+        sha256: 6957105acaf646bd45a85f651057bde93738a7124dc41d6324f8abfe530a7264
   2026.5.2:
     added_at: 2026-06-08T13:44:20.562572114Z
     assets:
