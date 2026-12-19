@@ -759,6 +759,27 @@ releases:
       x86_64-windows:
         url: https://github.com/jdx/fnox/releases/download/v1.53.0/fnox-x86_64-pc-windows-msvc.zip
         sha256: e4eb2798d783185e082856f2100db6df102d3f8b6cea00574fc3e305e2f41208
+  1.54.0:
+    added_at: 2026-12-19T12:58:08.931351942Z
+    assets:
+      aarch64-linux:
+        url: https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-aarch64-unknown-linux-musl.tar.gz
+        sha256: f9db4d0b97629a67346fa90a634226697fed6bfd21e3e109aa691ca5af6be750
+      aarch64-macos:
+        url: https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-aarch64-apple-darwin.tar.gz
+        sha256: 6c15346867e441bf0e8cac2083e897b08c075f46ce9fb8162bad308e53b1521d
+      aarch64-windows:
+        url: https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-aarch64-pc-windows-msvc.zip
+        sha256: 2efcfd897f67f678bfa039e0cdad67fd4e582063fb1f5c945087bed064595585
+      x86_64-linux:
+        url: https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-lite-x86_64-unknown-linux-musl.tar.gz
+        sha256: 2c2a283b3f73f15dd74e89fbe7977159e337c8d6c923c9b262c02fa694f872fd
+      x86_64-macos:
+        url: https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-x86_64-apple-darwin.tar.gz
+        sha256: 3bfcee57166cd195b4985ee1284ce63fb61559aac2f29620bfaff7cd9487b903
+      x86_64-windows:
+        url: https://github.com/jdx/fnox/releases/download/v1.54.0/fnox-x86_64-pc-windows-msvc.zip
+        sha256: f4cb992d97372db09c85be33f02484d576917ecd226abd87f7ab7bf2104ddbd8
 installs:
   1.17.0:
     any-any:
