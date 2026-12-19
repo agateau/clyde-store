@@ -1836,6 +1836,27 @@ releases:
       x86_64-windows:
         url: https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-windows-x86_64.zip
         sha256: bfe6eadb245dc8213e0d3feea316b520cb2aae92f5667ffd76059ba6b05c430c
+  4.5.2:
+    added_at: 2026-12-19T12:57:16.422192244Z
+    assets:
+      aarch64-linux:
+        url: https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz
+        sha256: 293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553
+      aarch64-windows:
+        url: https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-windows-arm64.zip
+        sha256: 696fd67ef8458fa2884e2f04062045d042be4cd6eff7340bb1103dda5cdeca81
+      any-macos:
+        url: https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz
+        sha256: 55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778
+      x86-windows:
+        url: https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-windows-i386.zip
+        sha256: 31752c2d7c7ece0fd5bd3173517bb182733f029e16f1c6798e0dadf4a81edc5f
+      x86_64-linux:
+        url: https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz
+        sha256: 0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a
+      x86_64-windows:
+        url: https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-windows-x86_64.zip
+        sha256: 146cb18047db605762c0ac1297fc52236d6d03ac0b866a40bbd680534d96d01d
 installs:
   3.20.0:
     any-any:
