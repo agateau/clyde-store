@@ -705,6 +705,24 @@ releases:
       x86_64-windows:
         url: https://github.com/jdx/usage/releases/download/v7.6.0/usage-x86_64-pc-windows-msvc.zip
         sha256: b7c8b703de8679729c705016e802796dbb813d34f032cf1778057cefd7c50f03
+  7.6.1:
+    added_at: 2026-12-19T12:57:29.215832227Z
+    assets:
+      aarch64-linux:
+        url: https://github.com/jdx/usage/releases/download/v7.6.1/usage-aarch64-unknown-linux-musl.tar.gz
+        sha256: e55955fb820ea2a0b4b41b0364251b1e61ef1363388da82485e77cede9c8d5b9
+      aarch64-windows:
+        url: https://github.com/jdx/usage/releases/download/v7.6.1/usage-aarch64-pc-windows-msvc.zip
+        sha256: 3764eff68ee4e72053da5077afc13c9474b4840d1fa5864461b6115bd9c6b1e2
+      any-macos:
+        url: https://github.com/jdx/usage/releases/download/v7.6.1/usage-universal-apple-darwin.tar.gz
+        sha256: 40e56f0eaccb34d369d45dd576e0c3eccfd1a1f9aae0272403610c530df879a2
+      x86_64-linux:
+        url: https://github.com/jdx/usage/releases/download/v7.6.1/usage-x86_64-unknown-linux-musl.tar.gz
+        sha256: 815761db2bfb98551f3ab9615d91524efa3f2d7b3404717a1f2d82e5f1c0c8f5
+      x86_64-windows:
+        url: https://github.com/jdx/usage/releases/download/v7.6.1/usage-x86_64-pc-windows-msvc.zip
+        sha256: 385c960cb8bdad7d4db4716ffbefb99129e70d376fa54f3ca998794c1d455937
 installs:
   2.18.2:
     any-any:
