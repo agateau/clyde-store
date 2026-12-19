@@ -1080,6 +1080,27 @@ releases:
       x86_64-windows:
         url: https://github.com/dprint/dprint/releases/download/0.66.1/dprint-x86_64-pc-windows-msvc.zip
         sha256: 366bfe1bf8f85c75ca91c5cb20e13394e0b4be8cbb87999258b3aa49f0ce7545
+  0.67.1:
+    added_at: 2026-12-19T12:57:51.456806308Z
+    assets:
+      aarch64-linux:
+        url: https://github.com/dprint/dprint/releases/download/0.67.1/dprint-aarch64-unknown-linux-musl.zip
+        sha256: 5a6e9839d32578c2e723d847408343ca887c6c9795c7421b39384f9fe239112c
+      aarch64-macos:
+        url: https://github.com/dprint/dprint/releases/download/0.67.1/dprint-aarch64-apple-darwin.zip
+        sha256: 49ff75bcaf8060fe291b9b10cb96ccf1e1aacaaf91e3a6c532a37620b0ef3dba
+      aarch64-windows:
+        url: https://github.com/dprint/dprint/releases/download/0.67.1/dprint-aarch64-pc-windows-msvc.zip
+        sha256: 7881ab750c12eb436c255a9df83d42335ea7316ac03d8aa9d73e73ff3355c628
+      x86_64-linux:
+        url: https://github.com/dprint/dprint/releases/download/0.67.1/dprint-x86_64-unknown-linux-musl.zip
+        sha256: a93bcc0748dbcbed274d123bbbee415247e06a118157963e54e069588ca8bbb0
+      x86_64-macos:
+        url: https://github.com/dprint/dprint/releases/download/0.67.1/dprint-x86_64-apple-darwin.zip
+        sha256: 21e7ff13f76fd3655713705a5dbfd188b9bc45f998a274093c4f38e774c7e1b7
+      x86_64-windows:
+        url: https://github.com/dprint/dprint/releases/download/0.67.1/dprint-x86_64-pc-windows-msvc.zip
+        sha256: 4445c286bcd014c72f2798f0a2390063caa6fbb78f49d7e54fa74b8c6f296073
 installs:
   0.34.5:
     any-any:
