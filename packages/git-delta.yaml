@@ -285,6 +285,24 @@ releases:
       x86_64-windows:
         url: https://github.com/dandavison/delta/releases/download/0.24.0/delta-0.24.0-x86_64-pc-windows-msvc.zip
         sha256: d3eabed6232111769fc1fbe344ff09fd676b350d7ca93ebe876123590dc83b73
+  0.25.0:
+    added_at: 2026-12-19T12:57:12.480753586Z
+    assets:
+      aarch64-linux:
+        url: https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-aarch64-unknown-linux-gnu.tar.gz
+        sha256: 116f1fc17f8eb68a41c2fb80222b6a5ff6c864403b224b7da71eb98264df6db8
+      aarch64-macos:
+        url: https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-aarch64-apple-darwin.tar.gz
+        sha256: a18a04a2f09b20851e56b51c7ef85aafe47a241fdd223b9e1936f3ba3f17d35d
+      x86-linux:
+        url: https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-i686-unknown-linux-gnu.tar.gz
+        sha256: 9f96caa9425bc34c5284999a067d30899dd035851bf2b718513de4b4e251325b
+      x86_64-linux:
+        url: https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-x86_64-unknown-linux-musl.tar.gz
+        sha256: 40a419159a6edcc8f8e23cdb68c7cbc6bb3648410e3d0261f680894ce57e9960
+      x86_64-windows:
+        url: https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-x86_64-pc-windows-msvc.zip
+        sha256: 5f5a533507d1e201eff1653a08201a7abd2b04d7467cbf28531bca7520457dac
 installs:
   0.15.1:
     any-any:
