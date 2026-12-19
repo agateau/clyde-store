@@ -267,6 +267,30 @@ releases:
       x86_64-windows:
         url: https://github.com/charmbracelet/vhs/releases/download/v0.9.0/vhs_0.9.0_Windows_x86_64.zip
         sha256: 9da16cca61123e78c90e8fdd95f4dc9185254f7b32c87c08de03d13e66b16ed6
+  2.0.1:
+    added_at: 2026-12-19T12:57:08.639506061Z
+    assets:
+      aarch64-linux:
+        url: https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Linux_arm64.tar.gz
+        sha256: 40dd3f91461e95c20193bbec9b76089d1c164638a883e1cc9c83b588036f77a0
+      aarch64-macos:
+        url: https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Darwin_arm64.tar.gz
+        sha256: fd6ebdca9c4d824926c6eaf1d52c3ab164d47b122bcd155dbcb5bb8d0c5d0438
+      x86-linux:
+        url: https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Linux_i386.tar.gz
+        sha256: 7810d0f550db947bc8dc75cb0b24f4b11f3cfcc0a113964cfc189b4225409e2e
+      x86-windows:
+        url: https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Windows_i386.zip
+        sha256: aa192c655cdbc397339a8a0d8ed698a36224232277c487fac15fa46ac9e57c8f
+      x86_64-linux:
+        url: https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Linux_x86_64.tar.gz
+        sha256: 3924d3e9fc9ae84704171475c4bc3d139a22b292025ed9d1c26dca1bd73ae9f2
+      x86_64-macos:
+        url: https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Darwin_x86_64.tar.gz
+        sha256: f83030b8caec560ba00635207e807b189b716eba6a2835374d557a93ec97dab1
+      x86_64-windows:
+        url: https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Windows_x86_64.zip
+        sha256: b2177702508861425704e7ee8d1bc815f6f4dbd98267030ad06fa0491cedd077
 installs:
   0.4.0:
     any-any:
