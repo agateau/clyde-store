@@ -1074,6 +1074,27 @@ releases:
       x86_64-windows:
         url: https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-x86_64-pc-windows-msvc.zip
         sha256: 9c5463e2d0974e31bee71346aa5cbf19167de1585a4abc1bae7b3b04604ea9c0
+  1.60.0:
+    added_at: 2026-12-20T13:03:07.967928586Z
+    assets:
+      aarch64-linux:
+        url: https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-aarch64-unknown-linux-musl.tar.gz
+        sha256: 0f87f3faa0b6de4316e75e599543d9011476299702015191ad085870466125ca
+      aarch64-macos:
+        url: https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-aarch64-apple-darwin.tar.gz
+        sha256: e106705404a9d8a6309378437503bc32d5e81c60afb194996ea8079f0936debd
+      aarch64-windows:
+        url: https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-aarch64-pc-windows-msvc.zip
+        sha256: 8f7fa830382e21a57e8ab72f62cbb2b624d84e990740c553560b3b0562347027
+      x86_64-linux:
+        url: https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-x86_64-unknown-linux-musl.tar.gz
+        sha256: c8f0c3c43a4ad4061857a491dce23427f2828f24cff2ebb6dd8d8024ba79a131
+      x86_64-macos:
+        url: https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-x86_64-apple-darwin.tar.gz
+        sha256: b6eb1eac785f2cde6257b5414848e45402151b491ca1fa18db622c7c8554eb77
+      x86_64-windows:
+        url: https://github.com/casey/just/releases/download/1.60.0/just-1.60.0-x86_64-pc-windows-msvc.zip
+        sha256: a23fd42ff359286f4e5144c95d577c5dcda5f8ad4087c0c57ed03178c71adec0
   1.7.0:
     added_at: null
     assets:
