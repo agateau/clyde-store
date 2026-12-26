@@ -282,6 +282,24 @@ releases:
       x86_64-windows:
         url: https://github.com/zellij-org/zellij/releases/download/v0.46.1/zellij-no-web-x86_64-pc-windows-msvc.zip
         sha256: 80a61e0b1cfbc51751a44d9b23d9c7f0ad917826dfe808a073b85df92b8a4473
+  0.46.2:
+    added_at: 2026-12-25T14:33:14.168553793Z
+    assets:
+      aarch64-linux:
+        url: https://github.com/zellij-org/zellij/releases/download/v0.46.2/zellij-aarch64-unknown-linux-musl.tar.gz
+        sha256: 41684daf7323b9912507081ad39b25217a255d2e0113e65da6f04c8b33143d76
+      aarch64-macos:
+        url: https://github.com/zellij-org/zellij/releases/download/v0.46.2/zellij-aarch64-apple-darwin.tar.gz
+        sha256: 3131cbb3b616d1ff841b1c6da15dd567a5897e8a0650e1b26f64f792faaf607a
+      x86_64-linux:
+        url: https://github.com/zellij-org/zellij/releases/download/v0.46.2/zellij-no-web-x86_64-unknown-linux-musl.tar.gz
+        sha256: d67bee93df7f870fabc1803c8520c250316f6821038ce44dbee007931c2f1c3f
+      x86_64-macos:
+        url: https://github.com/zellij-org/zellij/releases/download/v0.46.2/zellij-no-web-x86_64-apple-darwin.tar.gz
+        sha256: 54cca93e31d9f6d6171f4887ae450b0f5b917d0159a124541c028f68641ef943
+      x86_64-windows:
+        url: https://github.com/zellij-org/zellij/releases/download/v0.46.2/zellij-no-web-x86_64-pc-windows-msvc.zip
+        sha256: bc6abd0fd37b67ca01ce64837c428cf9034154c3bc52edb2969387a5f9d2baa1
 installs:
   0.0.0:
     any-any:
