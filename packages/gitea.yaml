@@ -1737,6 +1737,27 @@ releases:
       x86_64-windows:
         url: https://github.com/go-gitea/gitea/releases/download/v28.5.0/gitea-28.5.0-windows-amd64.exe.xz
         sha256: 09dee9bec370953a9ddda787e1430f4c5f3abd271419af056317fdc8ee26da80
+  29.0.0:
+    added_at: 2027-01-02T14:16:02.072523029Z
+    assets:
+      aarch64-linux:
+        url: https://github.com/go-gitea/gitea/releases/download/v29.0.0/gitea-29.0.0-linux-arm64.xz
+        sha256: c2e8adc4b799bdb0bb347778e3fb97867abc151cfc68d9c5151221bdef21d935
+      aarch64-macos:
+        url: https://github.com/go-gitea/gitea/releases/download/v29.0.0/gitea-29.0.0-darwin-arm64.xz
+        sha256: 911c106f2a5a362658e4b61e8c8a4a3d730cb242b574a2a8e0778b6f14d65cdb
+      aarch64-windows:
+        url: https://github.com/go-gitea/gitea/releases/download/v29.0.0/gitea-29.0.0-windows-arm64.exe.xz
+        sha256: fae22fec98c040291970ff29f735aa08c7948dea6cd23ce873d99fbcac5e9c88
+      x86_64-linux:
+        url: https://github.com/go-gitea/gitea/releases/download/v29.0.0/gitea-29.0.0-linux-amd64.xz
+        sha256: f3c18f33bca4f4fe23204376c3900cac300080b1f93961a6d644a91f7b419ac9
+      x86_64-macos:
+        url: https://github.com/go-gitea/gitea/releases/download/v29.0.0/gitea-29.0.0-darwin-amd64.xz
+        sha256: 14d819ed82e05288393cf98e2de7f28f0917bfc317d49a95f5e2ac830890a06e
+      x86_64-windows:
+        url: https://github.com/go-gitea/gitea/releases/download/v29.0.0/gitea-29.0.0-windows-amd64.exe.xz
+        sha256: 780d2384632dd5ab7d42aa3e8a3e3a4374edfc1a9c427056c91fa518615b4b00
 installs:
   1.17.0:
     any-any:
